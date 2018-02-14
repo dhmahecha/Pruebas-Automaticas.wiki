@@ -10,28 +10,23 @@ Diego Mahecha.
 Fabio Bolívar.
 
 ## APLICACIONES SELECCIONADAS PARA PRUEBAS
-- App1.
-- App2.
-- App3.
+- PRESTASHOP. Aplicación Web
+- CALENDULA. Aplicación Android
+- CAR REPORT. Aplicación Android
 
 ## HERRAMIENTAS A UTILIZAR Y ESTRATEGIA DE PRUEBAS
-Elegimos estas herramientas, por los siguientes motivos:
 
-- Cypress: Nos gustó a interfaz de usuario y la parte de "history" donde se visualiza la línea de tiempo de la prueba. Ideal para hacer demostraciones
+Se seleccionaron las siguientes herramientas:
 
-- Protractor
-- Webdriver.io
+- Cypress: Cuenta con una interfaz de usuario amigable y la codificación es sencilla. Maneja una opción de  "history" donde se visualiza la línea de tiempo de la prueba. Ideal para hacer demostraciones.
+
+- Nightwatch: Permite la realización de pruebas E2E headless, guardando reportes de cada una de las pruebas reealizadas.
 
 **TODAS**: Ofrecen integración con test frameworks, y utilizan sintaxis Jasmine (podemos homogenizar y el trabajo se podría reutilizar)
 
 Pruebas de Caja Negra ya que no requerimos saber el comportamiento interno de las aplicaciones
 
-##
-----------------------------------------------
-MIrar, sino borrar.......... 
-
-
-CARACTERÍSTICAS DE APP
+CARACTERÍSTICAS DE LA APLICACIÓN A REALIZAR 
 - Responsiva
 - Nativa
 - Híbrida
