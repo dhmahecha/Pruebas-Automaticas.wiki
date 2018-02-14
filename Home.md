@@ -9,10 +9,16 @@ Diego Mahecha.
 
 Fabio Bolívar.
 
+
+
 ## APLICACIONES SELECCIONADAS PARA PRUEBAS
-- PRESTASHOP. Aplicación Web
-- CALENDULA. Aplicación Android
-- CAR REPORT. Aplicación Android
+
+| Aplicación | Tipo | 
+| ------------- |:-------------:|
+|PRESTASHOP|Aplicación Web|
+|CALENDULA|Aplicación Android|
+|CAR REPORT|Aplicación Android|
+
 
 ## HERRAMIENTAS A UTILIZAR Y ESTRATEGIA DE PRUEBAS
 
