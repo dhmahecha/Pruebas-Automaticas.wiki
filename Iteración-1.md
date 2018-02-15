@@ -1,9 +1,9 @@
 ## OBJETIVOS
 
-1. Inicialmente se requiere hacer la instalación de las aplicaciones que serán sometidas a pruebas, definiendo los ambientes físicos/virtuales donde serán instaladas. Idealmente deben ejecutarse de forma liviana, esto basados en los fuentes que descargamos no son pesados.
-2. Conocimiento funcional de las aplicaciones. Se pretende conocer al 80% las funcionalidades que exponen las aplicaciones. Para esto se plantea:
-• Verificación de las características de la aplicación (si son responsivas, nativas o híbridas).
-• Inferir el tipo de información que se ingresa y que se recibe en las diferentes funcionalidades de las aplicaciones.
+1. Obtener conocimiento funcional de las aplicaciones que serán sometidas a pruebas.
+2. Obtener conocimiento técnico de las aplicaciones que serán sometidas a pruebas, de las herramientas de pruebas y de su ambiente de ejecución.
+3. Realizar el diseño inicial de la herramienta basado en los conocimientos previamente adquiridos.
+
 
 ## ESTRATEGIA DE PRUEBAS
 
