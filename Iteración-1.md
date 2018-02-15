@@ -16,3 +16,5 @@
 6. Conocimiento del lenguaje de las aplicaciones.
 7. Capacitación en montaje de APK.
 
+# DISEÑO DE LA HERRAMIENTA DE AUTOMATIZACIÓN DE PRUEBAS
+
