@@ -7,11 +7,10 @@
 
 ## ESTRATEGIA DE PRUEBAS
 
-1. Instalación de las aplicaciones que serán sometidas a pruebas.
-2. Conocimiento funcional de las aplicaciones:
-- Verificación de las características de la aplicación (si son responsivas, nativas o híbridas).
-- Inferir el tipo de información que se ingresa y que se recibe en las diferentes funcionalidades de las aplicaciones.
-3. Levantamiento de casos de uso iniciales por aplicación.
+1.	Inicialmente se requiere hacer la instalación de las aplicaciones que serán sometidas a pruebas, definiendo los ambientes físicos/virtuales donde serán instaladas. Idealmente deben ejecutarse de forma liviana, esto basados en los fuentes que descargamos no son pesados.
+2.	Conocimiento funcional de las aplicaciones. Se pretende conocer al 80% las funcionalidades que exponen las aplicaciones. Para esto se plantea:
+•	Verificación de las características de la aplicación (si son responsivas, nativas o híbridas).
+•	Inferir el tipo de información que se ingresa y que se recibe en las diferentes funcionalidades de las aplicaciones.
 4. Conocimiento de las herramientas para realizar pruebas.
 5. Conocimiento del ambiente de ejecución de las aplicaciones y de las pruebas.
 6. Conocimiento del lenguaje de las aplicaciones.
