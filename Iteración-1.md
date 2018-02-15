@@ -4,4 +4,12 @@
 2. Obtener conocimiento técnico de las aplicaciones que serán sometidas a pruebas, de las herramientas de pruebas y de su ambiente de ejecución.
 3. Realizar el diseño inicial de la herramienta basado en los conocimientos previamente adquiridos.
 
-ESTRATEGIA DE PRUEBAS
+## ESTRATEGIA DE PRUEBAS
+
+1. Instalación de las aplicaciones que serán sometidas a pruebas.
+2. Conocimiento funcional de las aplicaciones:
+- Verificación de las características de la aplicación (si son responsivas, nativas o híbridas).
+- Inferir el tipo de información que se ingresa y que se recibe en las diferentes funcionalidades de las aplicaciones.
+3. Levantamiento de casos de uso iniciales por aplicación.
+4. Conocimiento de las herramientas para realizar pruebas.
+5. 
