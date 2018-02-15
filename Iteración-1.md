@@ -12,4 +12,7 @@
 - Inferir el tipo de información que se ingresa y que se recibe en las diferentes funcionalidades de las aplicaciones.
 3. Levantamiento de casos de uso iniciales por aplicación.
 4. Conocimiento de las herramientas para realizar pruebas.
-5. 
+5. Conocimiento del ambiente de ejecución de las aplicaciones y de las pruebas.
+6. Conocimiento del lenguaje de las aplicaciones.
+7. Capacitación en montaje de APK.
+
