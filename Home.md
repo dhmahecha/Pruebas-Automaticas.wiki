@@ -13,11 +13,11 @@ Fabio Bolívar.
 
 ## APLICACIONES SELECCIONADAS PARA PRUEBAS
 
-| Aplicación | Tipo | 
-| ------------- |:-------------:|
-|PRESTASHOP|Aplicación Web|
-|CALENDULA|Aplicación Android|
-|CAR REPORT|Aplicación Android|
+| Aplicación | Tipo | URL |
+| ------------- |:-------------:| :-------------:|
+|PRESTASHOP|Aplicación Web|https://github.com/PrestaShop/PrestaShop.git|
+|CALENDULA|Aplicación Android|https://github.com/citiususc/calendula|
+|CAR REPORT|Aplicación Android|https://bitbucket.org/frigus02/car-report/src|
 
 
 ## HERRAMIENTAS A UTILIZAR Y ESTRATEGIA DE PRUEBAS
