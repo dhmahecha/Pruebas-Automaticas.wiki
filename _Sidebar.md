@@ -1,3 +1,3 @@
 ## Iteración 1
-- [[Iteración 1]]
+- [[Objetivos y Estrategia de Pruebas]]
 - [[Iteración-1---Resultados]]
