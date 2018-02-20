@@ -3,6 +3,6 @@
 ### Aplicaciones
 - [[Car Report]]
 
-- [[Resultados]]
+###[[Resultados]]
 - [[Iteración-1---Resultados]]
 - [[Diseño de la Aplicación]]
