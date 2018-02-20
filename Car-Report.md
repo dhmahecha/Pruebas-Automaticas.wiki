@@ -1,4 +1,4 @@
-## CASOS DE USO
+## Casos de uso
 
 | Código | Caso de Uso | Descripción |
 | ------------- | ------------- |:-------------:| 
