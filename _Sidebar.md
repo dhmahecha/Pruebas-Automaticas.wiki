@@ -1,8 +1,8 @@
 ## Iteración 1
-- [[Objetivos y Estrategia de Pruebas]]
+### [[Objetivos y Estrategia de Pruebas]]
 ### Aplicaciones
 - [[Car Report]]
-
+- [[Calendula]]
+- [[PrestaShop]]
 ### [[Resultados]]
-- [[Iteración-1---Resultados]]
-- [[Diseño de la Aplicación]]
+### [[Diseño de la Aplicación]]
