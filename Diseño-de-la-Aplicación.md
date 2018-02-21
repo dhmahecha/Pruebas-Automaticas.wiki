@@ -29,5 +29,7 @@
 
 ### 5. Identificación de los requerimientos técnicos para la ejecución de las herramientas de pruebas.
 
-Las herramientas que se requieren para la ejecución de las pruebas 
+Las herramientas que se requieren para la ejecución de la herramienta diseñada son:
+
+
 Se contará con una infraestructura en la nube 
