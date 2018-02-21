@@ -11,8 +11,7 @@
 2.	Conocimiento funcional de las aplicaciones. Se pretende conocer al 80% las funcionalidades que exponen las aplicaciones. Para esto se plantea:
 •	Verificación de las características de la aplicación (si son responsivas, nativas o híbridas).
 •	Inferir el tipo de información que se ingresa y que se recibe en las diferentes funcionalidades de las aplicaciones.
-4. Conocimiento de las herramientas para realizar pruebas.
-5. Conocimiento del ambiente de ejecución de las aplicaciones y de las pruebas.
-6. Conocimiento del lenguaje de las aplicaciones.
-7. Capacitación en montaje de APK.
+3. Conocimiento de las herramientas para realizar pruebas.
+4. Conocimiento del ambiente de ejecución de las aplicaciones y de las pruebas.
+5. Capacitación en montaje de APK.
 
