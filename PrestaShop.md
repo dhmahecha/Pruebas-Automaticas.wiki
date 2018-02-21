@@ -1,3 +1,7 @@
+# PRESTASHOP
+
+PrestaShop es una aplicación web e-commerce Open Source, ofrece una aplicación que provee el servicio de catálogos y carrito de compras, ofreciendo una herramienta útil tanto para clientes como para comerciantes. Está escrito en PHP, es personalizable, soporta ma mayoria de servicios de pago, cuenta con soporte para diferentes lenguajes y un agreadable diseño responsive.
+
 ## CASOS DE USO
 
 ### Marketplace
