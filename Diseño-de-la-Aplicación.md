@@ -29,10 +29,11 @@
 
 ### 5. Identificación de los requerimientos técnicos para la ejecución de las herramientas de pruebas.
 
-Las herramientas que se requieren pata la instalación del entorno de ejecución son:
+Las herramientas que se requieren para el entorno de instalación y ejecución de la herramienta diseñada son:
 
-## Manejador de paquetes por defecto para Node.js, un entorno de ejecución para JavaScript.
 ![npm](https://user-images.githubusercontent.com/21015154/36505646-30e88bc4-1722-11e8-9548-786b14c01a22.png)
+
+- Manejador de paquetes por defecto para Node.js, un entorno de ejecución para JavaScript.
 
 ![banner](https://user-images.githubusercontent.com/21015154/36505663-38bcc180-1722-11e8-81ed-a26c4ab1c381.jpg)
 ![descarga](https://user-images.githubusercontent.com/21015154/36505709-55312e64-1722-11e8-9d6e-db37ff490aa9.png)
