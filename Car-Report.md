@@ -1,3 +1,7 @@
+# Car Report
+
+Aplicación Android para el manejo de gastos de un automóvil. Se basa en reportes que va construyendo a medida que se agregan valores a la aplicación. Para esta app se ha navegado en un 80% en su parte funcional, habiendo navegado por todos sus menús, pero quedando pendiente únicamente apartados técnicos que se tendrán que empezar a probar ya con casos de uso más puntuales.
+
 ## Casos de uso
 
 | Código | Caso de Uso | Módulo | Descripción|
