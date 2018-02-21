@@ -1,3 +1,6 @@
+# Calendula
+
+Aplicación Android que permite la gestión de medicamentos, ya sea para uso personal o familiar. Se puede decir que la herramienta se conoció en un 90% en su parte funcional. Hasta el momento no se ha podido saber si es una aplicación nativa o híbrida.
 
 | Código | Caso de Uso | Módulo | Descripción|
 | ------------- | ------------- | ------------- |:-------------:| 
