@@ -19,6 +19,6 @@
 |Ejecutar prueba|Lanza la ejecución de las pruebas automáticas|
 |Generar reporte|Con base al resultado de ejecución de las pruebas se deben presentar reportes de manera amigable para el usuario |
 
-3. Diagrama de contexto de la aplicación
-4. Diseño del diagrama de despliegue de la aplicación.
-5. Identificación de los requerimientos técnicos para la ejecución de las herramientas de pruebas.
+### 3. Diagrama de contexto de la aplicación
+### 4. Diseño del diagrama de componentes.
+### 5. Identificación de los requerimientos técnicos para la ejecución de las herramientas de pruebas.
