@@ -23,4 +23,8 @@
 ![contexto](https://user-images.githubusercontent.com/21015154/36503193-3e7adaa6-171a-11e8-9a46-f889a45c3521.png)
 
 ### 4. Diseño del diagrama de componentes.
+
+![diagrama de componentes](https://user-images.githubusercontent.com/21015154/36500303-f2dae0c6-1711-11e8-82e3-c1cfbe4f4e46.jpg)
+
+
 ### 5. Identificación de los requerimientos técnicos para la ejecución de las herramientas de pruebas.
