@@ -68,4 +68,11 @@ Nos soportaremos en AWS para contar con una infraestructura en la nube que permi
 
 ![aws-logo](https://user-images.githubusercontent.com/21015154/36505724-6063cea4-1722-11e8-884e-879d3c03d590.png)
 
+Se requerira de:
+
+- Nodos EC2 para la instalación de la aplicación de pruebas y pata las aplicaciones que serán probadas.
+- Balanceador de carga: que permitan el escalamiento del modulo de ejecución
+- Cola: Que se enecargara de encolar las peticiones de procesamiento y distribuirlas en los diferentes nodos de ejecución.
+- Servidor NFS: Para almacenar los resultados multimedia y logs logrados en la ejecución de las pruebas.
+
 
