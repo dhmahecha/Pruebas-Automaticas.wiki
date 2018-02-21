@@ -9,6 +9,8 @@
 |	CU_PRESTASHOP_003	|	Búsqueda en catálogo	|	Catálogo	|	Consulta por el nombre especificado del producto	|
 |	CU_PRESTASHOP_004	|	Vista rápida de producto	|	Catálogo	|	Muestra una vista rápida con las características principales del producto y el boton de carrito de compras	|
 |	CU_PRESTASHOP_005	|	Filtrar productos	|	Catálogo	|	Permite la realización de filtro dentro del catálogo, por diferentes criterios (dependiendo del tipo de producto) 	|
+|	CU_PRESTASHOP_006	|	Ordenar productos	|	Catálogo	|	Permite ordenar la visualización de los productos por diferentes criterios (relevancia, nombre, precio) 	|
+|	CU_PRESTASHOP_007	|	Consultar producto	|	Catálogo	|	Permite la visualización del producto con todas las especificaciones del mismo, incluyendo fotos adicionales, detalles y descripción del producto 	|
 
 
 ### Administración
