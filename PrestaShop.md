@@ -19,6 +19,10 @@
 |	CU_PRESTASHOP_013	|	Ingresar datos personales y direcciones	|	Pagos	|	Ingresar datos personales y de direcciobes para realizar pago	|
 |	CU_PRESTASHOP_014	|	Modificar datos personales	|	Pagos	|	Modificar datos personales para realizar pago	|
 |	CU_PRESTASHOP_015	|	Modificar direcciones	|	Pagos	|	Permite modificar la/las direcciones registradas para realizar envio y facturación	|
+|	CU_PRESTASHOP_016	|	Consultar método de envío	|	Pagos	|	Consulta los métodos de envío disponibles para la realización del envío del pedido al cliente 	|
+|	CU_PRESTASHOP_017	|	Suscribirse a boletines	|	Subscripción	|	Permite suscribirse para recibir boletines con últimas noticias y promociones	|
+|	CU_PRESTASHOP_018	|	Darse de baja de boletines	|	Subscripción	|	Permite dar de baja la subscripción para recibir boletines con últimas noticias y promociones	|
+
 
 ### Administración
 
