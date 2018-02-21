@@ -33,7 +33,8 @@ Las herramientas que se requieren para el entorno de instalación y ejecución d
 
 ![npm](https://user-images.githubusercontent.com/21015154/36505646-30e88bc4-1722-11e8-9548-786b14c01a22.png)
 
-- Manejador de paquetes por defecto para Node.js, un entorno de ejecución para JavaScript.
+Manejador de paquetes por defecto para Node.js, un entorno de ejecución para JavaScript.
+
 
 ![banner](https://user-images.githubusercontent.com/21015154/36505663-38bcc180-1722-11e8-81ed-a26c4ab1c381.jpg)
 ![descarga](https://user-images.githubusercontent.com/21015154/36505709-55312e64-1722-11e8-9d6e-db37ff490aa9.png)
