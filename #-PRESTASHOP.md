@@ -1,6 +1,16 @@
-# PRESTASHOP
 
 PrestaShop es una aplicación web e-commerce Open Source, ofrece una aplicación que provee el servicio de catálogos y carrito de compras, ofreciendo una herramienta útil tanto para clientes como para comerciantes. Está escrito en PHP, es personalizable, soporta ma mayoria de servicios de pago, cuenta con soporte para diferentes lenguajes y un agreadable diseño responsive.
+
+## HERRAMIENTAS
+
+Para la correcta instalación y funcionamiento de la aplicación, se necesita configurar un servidor web con:
+
+PHP 5.4 
+MySQL 5.0
+Apache o Nginx
+
+
+You will also need a database administration tool, such as phpMyAdmin, in order to create a database for PrestaShop. We recommend the Apache or Nginx web servers (check out our example Nginx configuration file).
 
 ## CASOS DE USO
 
