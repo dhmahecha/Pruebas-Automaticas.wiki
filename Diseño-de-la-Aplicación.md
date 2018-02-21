@@ -6,7 +6,7 @@
 | Actor | Descripción |
 | ------------- |:-------------:| 
 |Tester|zz|
-|Tester|Mostrar Listado|
+|Gestor de Reportes|Mostrar Listado|
 
 2. Definición de casos de uso iniciales.
 3. Diagrama de contexto de la aplicación
