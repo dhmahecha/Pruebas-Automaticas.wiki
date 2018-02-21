@@ -52,14 +52,15 @@ Se usará una base de datos no relacional mongoDB que favorecerá la escalabilid
 ### - Solución de pruebas E2E
 
 ![images](https://user-images.githubusercontent.com/21015154/36505952-25396ca2-1723-11e8-8f51-0fba66f330af.png)
+ Herramienta basada en JavaScript, con una sintaxis familiar y se ejecuta bajo NodeJs 
+
 ![banner](https://user-images.githubusercontent.com/21015154/36505663-38bcc180-1722-11e8-81ed-a26c4ab1c381.jpg)
 
+Se escriben pruebas de una manera muy sencilla y rápida, sintaxis muy intuitiva.
 
-![aws-logo](https://user-images.githubusercontent.com/21015154/36505724-6063cea4-1722-11e8-884e-879d3c03d590.png)
 ![ligthouse](https://user-images.githubusercontent.com/21015154/36505943-1e899d0a-1723-11e8-8ed0-9de309e4a43f.jpeg)
 
 
+Nos soportaremos en AWS para contar con una infraestructura en la nube que soporte la ejecución tanto de la aplicación a probar como la ejecución de pruebas
 
-
-
-Se contará con una infraestructura en la nube 
+![aws-logo](https://user-images.githubusercontent.com/21015154/36505724-6063cea4-1722-11e8-884e-879d3c03d590.png)
