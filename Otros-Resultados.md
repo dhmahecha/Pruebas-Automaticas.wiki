@@ -2,6 +2,11 @@
 
 ## ESTRATEGIA DE PRUEBAS
 
+Inicialmente se requirió hacer la instalación de las aplicaciones que serán sometidas a pruebas, definiendo los ambientes virtuales donde serán ejecutadas.
+
+Para las aplicaicones Android (Calendula - Car Report) se instaló el emulador Nox Player 6.0.5.2. No se utilizó un dispositivo físico porque no todos los integrantes del grupo manejan Android en sus teléfonos móviles.
+
+
 4. Conocimiento de las herramientas para realizar pruebas.
 5. Conocimiento del ambiente de ejecución de las aplicaciones y de las pruebas.
 6. Conocimiento del lenguaje de las aplicaciones.
