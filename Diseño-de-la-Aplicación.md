@@ -5,7 +5,8 @@
 
 | Actor | Descripción |
 | ------------- |:-------------:| 
-|CU_CARREPORT_001|Mostrar Listado|Menu||
+|Tester|zz|
+|Tester|Mostrar Listado|
 
 2. Definición de casos de uso iniciales.
 3. Diagrama de contexto de la aplicación
