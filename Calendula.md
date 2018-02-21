@@ -5,13 +5,13 @@ Aplicación Android que permite la gestión de medicamentos, ya sea para uso per
 
 | Código | Caso de Uso | Módulo | Descripción|
 | ------------- | ------------- | ------------- |:-------------:| 
-|CU_CALENDULA_001|Recordatorios de medicación|Alertas||
-|CU_CALENDULA_002|Botiquín|Medicamentos||
-|CU_CALENDULA_003|Pautas flexibles|Programación||
-|CU_CALENDULA_004|Ajuste a la rutina personal|Programación||
+|CU_CALENDULA_001|Crear recordatorios de medicación|Alertas||
+|CU_CALENDULA_002|Configurar botiquín|Medicamentos||
+|CU_CALENDULA_003|Crear pautas flexibles|Programación||
+|CU_CALENDULA_004|Ajustar la rutina personal|Programación||
 |CU_CALENDULA_005|Múltiples pacientes|Usuarios||
-|CU_CALENDULA_006|Recorrido APP|Configuración||
-|CU_CALENDULA_007|Ajustes|Configuración||
+|CU_CALENDULA_006|Realizar recorrido APP|Configuración||
+|CU_CALENDULA_007|Ver Ajustes|Configuración||
 
 
 Documento de exploración: https://github.com/dhmahecha/Pruebas-Automaticas/blob/master/Documentacion/Entrega1/Documentaci%C3%B3n%20de%20pruebas%20aplicaciones%20Android%20-%20Calendula.pdf
