@@ -27,9 +27,9 @@
 ![diagrama de componentes](https://user-images.githubusercontent.com/21015154/36500303-f2dae0c6-1711-11e8-82e3-c1cfbe4f4e46.jpg)
 
 
-### 5. Identificación de los requerimientos técnicos para la ejecución de las herramientas de pruebas.
+### 5. Identificación de los requerimientos técnicos para la ejecución de las aplicación de pruebas.
 
-Las herramientas que se requieren para el entorno de instalación y ejecución de la herramienta diseñada son:
+Las herramientas que se requieren para el entorno de desarrollo, instalación y ejecución  de la aplicación diseñada son:
 
 ![npm](https://user-images.githubusercontent.com/21015154/36505646-30e88bc4-1722-11e8-9548-786b14c01a22.png)
 
