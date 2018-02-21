@@ -5,7 +5,7 @@
 
 | Actor | Descripción |
 | ------------- |-------------| 
-|Tester|Usuario encargado de ejecutar las pruebas de una de las aplicaciones selecionadas|
+|Tester|Usuario encargado de ejecutar las pruebas de una de las aplicaciones seleccionadas|
 |Gestor de Reportes|Es el encargado de la generación de reportes con base a los resultados obtenidos en la ejecución de las pruebas|
 
 ### 2. Definición de casos de uso iniciales.
@@ -14,7 +14,10 @@
 
 | Caso de uso | Descripción |
 | ------------- |-------------| 
-|Tester|Usuario encargado de ejecutar las pruebas de una de las aplicaciones selecionadas|
+|Instalar software pruebas|soporta la instalación del software necesario para la ejecución de pruebas automáticas, requiere del gestor de instalación npm|
+|Configurar prueba|Permite la configuración de las pruebas que serán ejecutadas|
+|Ejecutar prueba|Lanza la ejecución de las pruebas automáticas|
+|Generar reporte|Con base al resultado de ejecución de las pruebas se deben presentar reportes de manera amigable para el usuario |
 
 3. Diagrama de contexto de la aplicación
 4. Diseño del diagrama de despliegue de la aplicación.
