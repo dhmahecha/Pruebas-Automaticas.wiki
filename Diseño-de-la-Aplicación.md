@@ -32,4 +32,14 @@
 Las herramientas que se requieren para la ejecución de la herramienta diseñada son:
 
 
+![npm](https://user-images.githubusercontent.com/21015154/36505646-30e88bc4-1722-11e8-9548-786b14c01a22.png)
+
+![banner](https://user-images.githubusercontent.com/21015154/36505663-38bcc180-1722-11e8-81ed-a26c4ab1c381.jpg)
+![descarga](https://user-images.githubusercontent.com/21015154/36505709-55312e64-1722-11e8-9d6e-db37ff490aa9.png)
+
+![aws-logo](https://user-images.githubusercontent.com/21015154/36505724-6063cea4-1722-11e8-884e-879d3c03d590.png)
+![ligthouse](https://user-images.githubusercontent.com/21015154/36505943-1e899d0a-1723-11e8-8ed0-9de309e4a43f.jpeg)
+
+![images](https://user-images.githubusercontent.com/21015154/36505952-25396ca2-1723-11e8-8f51-0fba66f330af.png)
+
 Se contará con una infraestructura en la nube 
