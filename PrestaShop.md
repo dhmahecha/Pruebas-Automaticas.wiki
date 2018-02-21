@@ -14,8 +14,11 @@
 |	CU_PRESTASHOP_008	|	Añadir producto al carrito de compras	|	Carrito de compras	|	Permite añadir un producto al carrito de compras 	|
 |	CU_PRESTASHOP_009	|	Eliminar producto al carrito de compras	|	Carrito de compras	|	Permite eliminar un producto al carrito de compras 	|
 |	CU_PRESTASHOP_010	|	Modificar producto al carrito de compras	|	Carrito de compras	|	Permite modificar la cantidad de un producto dentro del carrito de compras 	|
-
-
+|	CU_PRESTASHOP_011	|	Consultar productos en carrito de compras	|	Carrito de compras	|	Permite consultar los productos existentes en el carrito de compras 	|
+|	CU_PRESTASHOP_012	|	Pagar compra	|	Pagos	|	Permite pagar los productos incluidos en el carrito de compras 	|
+|	CU_PRESTASHOP_013	|	Ingresar datos personales y direcciones	|	Pagos	|	Ingresar datos personales y de direcciobes para realizar pago	|
+|	CU_PRESTASHOP_014	|	Modificar datos personales	|	Pagos	|	Modificar datos personales para realizar pago	|
+|	CU_PRESTASHOP_015	|	Modificar direcciones	|	Pagos	|	Permite modificar la/las direcciones registradas para realizar envio y facturación	|
 
 ### Administración
 
