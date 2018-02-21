@@ -9,8 +9,8 @@ Para la correcta instalación y funcionamiento de la aplicación, se necesita co
 ![mysql](https://user-images.githubusercontent.com/21014467/36505462-9ae6c546-1721-11e8-90fb-62eb30e47fae.png)
 ![apache](https://user-images.githubusercontent.com/21014467/36505476-a4eea022-1721-11e8-92f3-5d914ec3ee8d.jpeg)
 
+Tambien es necesario una herramienta de administración de la base de datos, para crear la base de datos para la configuración de PrestaShop.
 
-You will also need a database administration tool, such as phpMyAdmin, in order to create a database for PrestaShop. We recommend the Apache or Nginx web servers (check out our example Nginx configuration file).
 
 ## CASOS DE USO
 
