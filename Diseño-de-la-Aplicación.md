@@ -20,5 +20,7 @@
 |Generar reporte|Con base al resultado de ejecución de las pruebas se deben presentar reportes de manera amigable para el usuario |
 
 ### 3. Diagrama de contexto de la aplicación
+![contexto](https://user-images.githubusercontent.com/21015154/36503193-3e7adaa6-171a-11e8-9a46-f889a45c3521.png)
+
 ### 4. Diseño del diagrama de componentes.
 ### 5. Identificación de los requerimientos técnicos para la ejecución de las herramientas de pruebas.
