@@ -12,6 +12,10 @@
 
 ![casos de uso](https://user-images.githubusercontent.com/21015154/36500269-de34f120-1711-11e8-80fc-937be4733f32.jpg)
 
+| Caso de uso | Descripción |
+| ------------- |-------------| 
+|Tester|Usuario encargado de ejecutar las pruebas de una de las aplicaciones selecionadas|
+
 3. Diagrama de contexto de la aplicación
 4. Diseño del diagrama de despliegue de la aplicación.
 5. Identificación de los requerimientos técnicos para la ejecución de las herramientas de pruebas.
