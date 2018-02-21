@@ -4,5 +4,4 @@
 - [[Car Report]]
 - [[Calendula]]
 - [[PrestaShop]]
-### [[Otros Resultados]]
 ### [[Diseño de la Aplicación]]
