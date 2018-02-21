@@ -1,3 +1,5 @@
+## ADMINISTRACIÓN
+
 |	Código	|	Caso de uso	|	Modulo	|	Descripción	|
 | ------------- | ------------- | ------------- |:-------------:| 
 |	CU_PRESTASHOP_ADMIN_001	|	Consultar listado de Pedidos	|	Pedidos	|	Consulta todo el histórico de pedidos del Marketplace	|
