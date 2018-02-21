@@ -1,6 +1,6 @@
 ## CASOS DE USO
 
-## Administración
+### Administración
 
 |	Código	|	Caso de uso	|	Modulo	|	Descripción	|
 | ------------- | ------------- | ------------- |:-------------:| 
