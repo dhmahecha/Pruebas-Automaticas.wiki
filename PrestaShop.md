@@ -11,6 +11,10 @@
 |	CU_PRESTASHOP_005	|	Filtrar productos	|	Catálogo	|	Permite la realización de filtro dentro del catálogo, por diferentes criterios (dependiendo del tipo de producto) 	|
 |	CU_PRESTASHOP_006	|	Ordenar productos	|	Catálogo	|	Permite ordenar la visualización de los productos por diferentes criterios (relevancia, nombre, precio) 	|
 |	CU_PRESTASHOP_007	|	Consultar producto	|	Catálogo	|	Permite la visualización del producto con todas las especificaciones del mismo, incluyendo fotos adicionales, detalles y descripción del producto 	|
+|	CU_PRESTASHOP_008	|	Añadir producto al carrito de compras	|	Carrito de compras	|	Permite añadir un producto al carrito de compras 	|
+|	CU_PRESTASHOP_009	|	Eliminar producto al carrito de compras	|	Carrito de compras	|	Permite eliminar un producto al carrito de compras 	|
+|	CU_PRESTASHOP_010	|	Modificar producto al carrito de compras	|	Carrito de compras	|	Permite modificar la cantidad de un producto dentro del carrito de compras 	|
+
 
 
 ### Administración
