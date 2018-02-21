@@ -5,9 +5,9 @@ PrestaShop es una aplicación web e-commerce Open Source, ofrece una aplicación
 
 Para la correcta instalación y funcionamiento de la aplicación, se necesita configurar un servidor web con:
 
-PHP 5.4 
-MySQL 5.0
-Apache o Nginx
+PHP 5.4 ![php](https://user-images.githubusercontent.com/21014467/36505447-8b86ee3c-1721-11e8-85ac-68547be31774.png)
+MySQL 5.0  ![mysql](https://user-images.githubusercontent.com/21014467/36505462-9ae6c546-1721-11e8-90fb-62eb30e47fae.png)
+Apache ![apache](https://user-images.githubusercontent.com/21014467/36505476-a4eea022-1721-11e8-92f3-5d914ec3ee8d.jpeg)
 
 
 You will also need a database administration tool, such as phpMyAdmin, in order to create a database for PrestaShop. We recommend the Apache or Nginx web servers (check out our example Nginx configuration file).
