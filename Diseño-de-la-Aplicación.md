@@ -55,12 +55,17 @@ Se usará una base de datos no relacional mongoDB que favorecerá la escalabilid
  Herramienta basada en JavaScript, con una sintaxis familiar y se ejecuta bajo NodeJs 
 
 ![banner](https://user-images.githubusercontent.com/21015154/36505663-38bcc180-1722-11e8-81ed-a26c4ab1c381.jpg)
-
 Se escriben pruebas de una manera muy sencilla y rápida, sintaxis muy intuitiva.
 
+### - Auditoria
+
 ![ligthouse](https://user-images.githubusercontent.com/21015154/36505943-1e899d0a-1723-11e8-8ed0-9de309e4a43f.jpeg)
+Lighthouse es una herramienta automatizada de código abierto diseñada para mejorar la calidad de tus apps web
 
+### - Infraestructura requerida
 
-Nos soportaremos en AWS para contar con una infraestructura en la nube que soporte la ejecución tanto de la aplicación a probar como la ejecución de pruebas
+Nos soportaremos en AWS para contar con una infraestructura en la nube que permita la ejecución tanto de la aplicación a probar como la ejecución de pruebas de una manera escalable.
 
 ![aws-logo](https://user-images.githubusercontent.com/21015154/36505724-6063cea4-1722-11e8-884e-879d3c03d590.png)
+
+
