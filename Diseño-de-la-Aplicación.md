@@ -5,8 +5,8 @@
 
 | Actor | Descripción |
 | ------------- |:-------------:| 
-|Tester|zz|
-|Gestor de Reportes|Mostrar Listado|
+|Tester|Usuario encargado de ejecutar las pruebas de una de las aplicaciones selecionadas|
+|Gestor de Reportes|Es el encargado de la generación de reportes con base a los resultados obtenidos en la ejecución de las pruebas|
 
 2. Definición de casos de uso iniciales.
 3. Diagrama de contexto de la aplicación
