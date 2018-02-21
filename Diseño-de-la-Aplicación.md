@@ -49,7 +49,7 @@ Entorno en tiempo de ejecución multiplataforma, de código abierto, para la cap
 
 Se usará una base de datos no relacional mongoDB que favorecerá la escalabilidad de la aplicación
 
-
+### - Solución de pruebas E2E
 
 ![images](https://user-images.githubusercontent.com/21015154/36505952-25396ca2-1723-11e8-8f51-0fba66f330af.png)
 ![banner](https://user-images.githubusercontent.com/21015154/36505663-38bcc180-1722-11e8-81ed-a26c4ab1c381.jpg)
