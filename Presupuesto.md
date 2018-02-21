@@ -8,3 +8,8 @@
 
 
 ### - Diseño de la aplicación -> 15%
+
+- Casos de uso iniciales
+- Diagrama de componentes
+- Diagrama contextual
+
