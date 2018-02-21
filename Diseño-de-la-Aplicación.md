@@ -47,4 +47,7 @@ Manejador de paquetes por defecto para Node.js, un entorno de ejecución para Ja
 
 ![images](https://user-images.githubusercontent.com/21015154/36505952-25396ca2-1723-11e8-8f51-0fba66f330af.png)
 
+![nodejs](https://user-images.githubusercontent.com/21015154/36507110-b4ffdb52-1726-11e8-8889-eba13b3cad16.png)
+
+
 Se contará con una infraestructura en la nube 
