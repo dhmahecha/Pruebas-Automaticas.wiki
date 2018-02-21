@@ -1,6 +1,5 @@
-
-
 |	Código	|	Caso de uso	|	Modulo	|	Descripción	|
+| ------------- | ------------- | ------------- |:-------------:| 
 |	CU_PRESTASHOP_ADMIN_001	|	Consultar listado de Pedidos	|	Pedidos	|	Consulta todo el histórico de pedidos del Marketplace	|
 |	CU_PRESTASHOP_ADMIN_002	|	Consultar listado de facturas por fecha	|	Pedidos	|	Consulta en PDF de las facturas generadas en el Marketplace por fecha	|
 |	CU_PRESTASHOP_ADMIN_003	|	Consultar listado de facturas por estado	|	Pedidos	|	Consulta en PDF de las facturas generadas en el Marketplace  por estado	|
