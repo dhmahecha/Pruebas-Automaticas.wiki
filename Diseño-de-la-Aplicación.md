@@ -31,6 +31,8 @@
 
 Las herramientas que se requieren para el entorno de desarrollo, instalación y ejecución  de la aplicación diseñada son:
 
+### - Instalación
+
 ![npm](https://user-images.githubusercontent.com/21015154/36505646-30e88bc4-1722-11e8-9548-786b14c01a22.png)
 
 Manejador de paquetes por defecto para Node.js, un entorno de ejecución para JavaScript.
