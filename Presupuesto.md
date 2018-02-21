@@ -12,4 +12,5 @@
 - Casos de uso iniciales
 - Diagrama de componentes
 - Diagrama contextual
+- Identificación de los requerimientos técnicos de la aplicación.
 
