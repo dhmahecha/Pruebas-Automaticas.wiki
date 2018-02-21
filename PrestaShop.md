@@ -1,5 +1,11 @@
 ## CASOS DE USO
 
+### Marketplace
+
+|	Código	|	Caso de uso	|	Modulo	|	Descripción	|
+| ------------- | ------------- | ------------- |:-------------:| 
+|	CU_PRESTASHOP_001	|	Visualizar productos destacados	|	Catálogo	|	Muestra en la pantalla principal los productos destacados	|
+
 ### Administración
 
 |	Código	|	Caso de uso	|	Modulo	|	Descripción	|
