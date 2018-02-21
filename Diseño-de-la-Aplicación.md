@@ -4,7 +4,7 @@
 ![actores](https://user-images.githubusercontent.com/21015154/36500250-c66dc9cc-1711-11e8-8506-bb9259f94797.jpg)
 
 | Actor | Descripción |
-| ------------- |:-------------:| 
+| ------------- |-------------| 
 |Tester|Usuario encargado de ejecutar las pruebas de una de las aplicaciones selecionadas|
 |Gestor de Reportes|Es el encargado de la generación de reportes con base a los resultados obtenidos en la ejecución de las pruebas|
 
