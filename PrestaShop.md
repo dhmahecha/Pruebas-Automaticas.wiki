@@ -5,6 +5,11 @@
 |	Código	|	Caso de uso	|	Modulo	|	Descripción	|
 | ------------- | ------------- | ------------- |:-------------:| 
 |	CU_PRESTASHOP_001	|	Visualizar productos destacados	|	Catálogo	|	Muestra en la pantalla principal los productos destacados	|
+|	CU_PRESTASHOP_002	|	Consultar productos	|	Catálogo	|	Consulta todo el listado de productos del marketplace	|
+|	CU_PRESTASHOP_003	|	Búsqueda en catálogo	|	Catálogo	|	Consulta por el nombre especificado del producto	|
+|	CU_PRESTASHOP_004	|	Vista rápida de producto	|	Catálogo	|	Muestra una vista rápida con las características principales del producto y el boton de carrito de compras	|
+|	CU_PRESTASHOP_005	|	Filtrar productos	|	Catálogo	|	Permite la realización de filtro dentro del catálogo, por diferentes criterios (dependiendo del tipo de producto) 	|
+
 
 ### Administración
 
