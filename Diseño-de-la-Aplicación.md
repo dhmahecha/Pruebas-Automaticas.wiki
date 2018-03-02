@@ -26,8 +26,11 @@
 
 ![diagrama de componentes](https://user-images.githubusercontent.com/21015154/36500303-f2dae0c6-1711-11e8-82e3-c1cfbe4f4e46.jpg)
 
+### 5. Modelo de Datos.
 
-### 5. Identificación de los requerimientos técnicos para la ejecución de las aplicación de pruebas.
+![modelo de datos](https://user-images.githubusercontent.com/21015154/36879761-48511d0e-1d93-11e8-9c61-d6f2d67712e8.jpg)
+
+### 6. Identificación de los requerimientos técnicos para la ejecución de las aplicación de pruebas.
 
 Las herramientas que se requieren para el entorno de desarrollo, instalación y ejecución  de la aplicación diseñada son:
 
