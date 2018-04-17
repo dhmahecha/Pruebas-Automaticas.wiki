@@ -1,0 +1,1 @@
+### Diagrama de contexto de la aplicación
