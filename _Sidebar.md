@@ -8,3 +8,10 @@
 ### [[Diseño de la Aplicación]]
 
 ## Iteración 2
+### [[Objetivos y Estrategia de Pruebas It2]]
+### [[Presupuesto It2]]
+### Resultados por Aplicación
+- [[Calendula]]
+- [[Car Report]]
+- [[PrestaShop]]
+### [[Diseño de la Aplicación It2]]
