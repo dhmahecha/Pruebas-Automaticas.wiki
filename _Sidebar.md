@@ -11,7 +11,7 @@
 ### [[Objetivos y Estrategia de Pruebas It2]]
 ### [[Presupuesto It2]]
 ### Resultados por Aplicación
-- [[Calendula]]
-- [[Car Report]]
-- [[PrestaShop]]
+- [[Calendula It2]]
+- [[Car Report It2]]
+- [[PrestaShop It2]]
 ### [[Diseño de la Aplicación It2]]
