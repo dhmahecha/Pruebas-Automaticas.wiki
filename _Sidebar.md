@@ -12,4 +12,3 @@
 ### [[Presupuesto Iteración 2]]
 ### [[Funcionalidades Herramienta de Pruebas]]
 ### [[Diseño de la Aplicación Iteración 2]]
-- [[Diagrama de contexto iteración 2]]
