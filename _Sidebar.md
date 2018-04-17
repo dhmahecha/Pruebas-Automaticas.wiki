@@ -10,6 +10,7 @@
 ## Iteración 2
 ### [[Objetivos y Estrategia de Pruebas It2]]
 ### [[Presupuesto It2]]
+### [[Funcionalidades Herramienta de Pruebas]]
 ### Resultados por Aplicación
 - [[Calendula It2]]
 - [[Car Report It2]]
